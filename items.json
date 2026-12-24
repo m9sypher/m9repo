@@ -2046,22 +2046,6 @@
     "difference": "+0.0261"
   },
   {
-    "skinName": "Kilowatt Case",
-    "marketHashName": "Kilowatt Case",
-    "price": 23.9513,
-    "buyCmd": "!kilo1",
-    "imageUrl": "https://community.fastly.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJKz2lu_XsnXwtmkJjSU91dh8bj35VTqVBP4io_frnEVvqf_a6VoIfGSXz7Hlbwg57QwSS_mxhl15jiGyN37c3_GZw91W8BwRflK7EfKsa2sfw/330x192?allow_animated=1",
-    "markupPercent": 45,
-    "markupLock": false,
-    "cachedAt": "12/22/26, 11:14 AM",
-    "popularityIndex": 0,
-    "marketActivity": 0,
-    "lockAPIscrape": 1797967186040,
-    "isgame": 0,
-    "assetid": "53331428770",
-    "difference": "+0.0191"
-  },
-  {
     "skinName": "Dreams & Nightmares Case",
     "marketHashName": "Dreams & Nightmares Case",
     "price": 174.1914,
